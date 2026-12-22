@@ -1,5 +1,7 @@
 # Mod List
 
+![Mod List: installed mods on the left, details on the right (illustration)](banner.svg)
+
 A mod for DataCenter Tycoon. It adds a **Mods** button to the title screen and the Esc menu that shows your installed mods with their icon and details.
 
 Unofficial. Not made or checked by the game's developer.

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="Mod List: your installed mods on the left, details of the selected mod on the right">
+  <rect width="960" height="420" rx="16" fill="#0b1220"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f2f6ff">
+    <text x="48" y="64" font-size="38" font-weight="700">Mod List</text>
+    <text x="48" y="94" font-size="17" fill="#aabad2">See your DataCenter Tycoon mods from the title screen and the Esc menu</text>
+
+    <g fill="#101c33" stroke="#24406e">
+      <rect x="48" y="128" width="300" height="72" rx="10" fill="#1a3560" stroke="#40beff"/>
+      <rect x="48" y="212" width="300" height="72" rx="10"/>
+      <rect x="48" y="296" width="300" height="72" rx="10"/>
+      <rect x="368" y="128" width="544" height="240" rx="14"/>
+    </g>
+    <rect x="58" y="144" width="5" height="40" rx="2" fill="#40beff"/>
+
+    <g>
+      <rect x="76" y="142" width="44" height="44" rx="10" fill="#1f8ff0"/>
+      <rect x="76" y="226" width="44" height="44" rx="10" fill="#f5a623"/>
+      <rect x="76" y="310" width="44" height="44" rx="10" fill="#2e5c9a"/>
+      <rect x="396" y="156" width="88" height="88" rx="20" fill="#1f8ff0"/>
+    </g>
+    <g fill="#fff">
+      <path d="M85 151h11v11H85zM100 151h11v11h-11zM85 166h11v11H85zM106 164l8 8-8 8-8-8z"/>
+      <path d="M101 232l-13 19h9l-3 13 15-21h-9z"/>
+      <path d="M421 175h21v21h-21zM450 175h21v21h-21zM421 204h21v21h-21zM461 199l15 15-15 15-15-15z"/>
+    </g>
+    <text x="98" y="340" font-size="24" font-weight="700" text-anchor="middle">Y</text>
+
+    <g font-size="18" font-weight="600">
+      <text x="136" y="170">Mod List</text>
+      <text x="136" y="254">MV Unlock</text>
+      <text x="136" y="338">Your mod</text>
+    </g>
+    <text x="504" y="184" font-size="28" font-weight="700">Mod List</text>
+    <text x="504" y="212" font-size="16" fill="#aabad2">by SPOONFAM</text>
+    <text x="504" y="236" font-size="14" fill="#8694ac">Version 1.1.0</text>
+    <rect x="396" y="264" width="92" height="30" rx="6" fill="none" stroke="#34d378"/>
+    <text x="442" y="284" font-size="14" font-weight="600" fill="#34d378" text-anchor="middle">Enabled</text>
+    <path d="M396 312H884" stroke="#24406e"/>
+    <text x="396" y="344" font-size="16" fill="#aabad2">A Mods button in the title and pause menus that lists your mods.</text>
+
+    <text x="480" y="402" font-size="14" fill="#8694ac" text-anchor="middle">Unofficial fan mod. Illustration, not a screenshot.</text>
+  </g>
+</svg>
