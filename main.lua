@@ -275,27 +275,34 @@ local function add_row_to(menu_widget)
   end
 end
 
-DCT.on("map_loaded", function() rows = {} end) -- a load destroys widgets
+local found, ticks = {}, 0 -- menus on screen; searching the game is slow, so only twice a second
+DCT.on("map_loaded", function() rows, found = {}, {} end) -- a load destroys widgets
 
 DCT.every(100, function()
-  for _, class in ipairs(MENUS) do
-    for _, w in ipairs(FindAllOf(class) or {}) do
-      if DCT.valid(w) and w:IsVisible() then
-        local key = w:GetAddress()
-        local r = rows[key]
-        if r and DCT.valid(r.box) and DCT.valid(r.frame:GetParent()) then -- re-add if the game rebuilt the list
-          local hovered = r.box:IsHovered()
-          if hovered ~= r.hovered then
-            r.hovered = hovered
-            r.box:SetBrushColor(hovered and r.look.hover or r.look.fill)
-          end
-        else
-          local ok, result = pcall(add_row_to, w)
-          rows[key] = ok and result or nil
-          if not (ok and result) and not logged[class] then
-            logged[class] = true
-            DCT.warn("%s: Mods button not added: %s", class, tostring(ok and "no list with 'Settings' found" or result))
-          end
+  ticks = ticks + 1
+  if ticks % 5 == 1 then
+    found = {}
+    for _, class in ipairs(MENUS) do
+      for _, w in ipairs(FindAllOf(class) or {}) do found[#found + 1] = { w, class } end
+    end
+  end
+  for _, f in ipairs(found) do
+    local w, class = f[1], f[2]
+    if DCT.valid(w) and w:IsVisible() then
+      local key = w:GetAddress()
+      local r = rows[key]
+      if r and DCT.valid(r.box) and DCT.valid(r.frame:GetParent()) then -- re-add if the game rebuilt the list
+        local hovered = r.box:IsHovered()
+        if hovered ~= r.hovered then
+          r.hovered = hovered
+          r.box:SetBrushColor(hovered and r.look.hover or r.look.fill)
+        end
+      else
+        local ok, result = pcall(add_row_to, w)
+        rows[key] = ok and result or nil
+        if not (ok and result) and not logged[class] then
+          logged[class] = true
+          DCT.warn("%s: Mods button not added: %s", class, tostring(ok and "no list with 'Settings' found" or result))
         end
       end
     end

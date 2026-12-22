@@ -1,7 +1,7 @@
 {
   "id": "ModList",
   "name": "Mod List",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": "SPOONFAM",
   "description": "A Mods button in the title and pause menus that lists your mods. F3 works anywhere.",
   "min_modkit": "0.8.3",
